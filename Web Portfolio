@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Vardhan - Business Analyst Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Aditya Vardhan</div>
+                <ul>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-content">
+                [cite_start]<h1>Aditya Vardhan [cite: 1]</h1>
+                [cite_start]<p class="subtitle">Motivated Business Analytics student aiming to apply data analysis, financial modeling, and problem-solving skills to drive business growth. [cite: 6] [cite_start]Passionate about using Power BI, Tableau, Excel, and SQL to generate insights. [cite: 7, 8]</p>
+                <a href="#contact" class="cta-button">Get In Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="projects" class="container">
+        <h2>Featured Projects</h2>
+        
+        <div class="project-grid">
+            <div class="project-card">
+                [cite_start]<h3>User Engagement Metrics for Instagram [cite: 33]</h3>
+                [cite_start]<p><strong>Tools:</strong> Power BI [cite: 33]</p>
+                [cite_start]<p>Designed dashboards for engagement, reach, and follower growth. [cite: 34] [cite_start]Automated data refresh and built advanced visuals to highlight content strategy. [cite: 35]</p>
+                </div>
+            
+            <div class="project-card">
+                [cite_start]<h3>Operational and Customer Data of Zomato [cite: 38]</h3>
+                [cite_start]<p><strong>Tools:</strong> Tableau [cite: 38]</p>
+                [cite_start]<p>Created interactive dashboards on restaurant performance and delivery metrics. [cite: 39] [cite_start]Enabled stakeholders to explore customer trends and operational efficiency. [cite: 39]</p>
+                </div>
+
+            <div class="project-card">
+                [cite_start]<h3>Comparative Financial Analysis of Apple Inc. & Samsung [cite: 40]</h3>
+                [cite_start]<p><strong>Tools:</strong> Excel, Ratio Analysis [cite: 40]</p>
+                [cite_start]<p>Analyzed profitability, liquidity, and solvency ratios for FY 2023-2024. [cite: 40] [cite_start]Recommended Apple for growth-oriented investors and Samsung for conservative investors. [cite: 42]</p>
+                </div>
+
+            <div class="project-card">
+                [cite_start]<h3>Data Analysis of CRED Case [cite: 36]</h3>
+                [cite_start]<p><strong>Tools:</strong> Excel [cite: 36]</p>
+                [cite_start]<p>Performed transaction trend and retention analysis for CRED users. [cite: 37] [cite_start]Built financial models and visualizations for management insights. [cite: 37]</p>
+                </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div>
+                    <h4>Analytics Tools</h4>
+                    [cite_start]<p>Power BI, Tableau, Excel [cite: 18]</p>
+                </div>
+                <div>
+                    <h4>Databases</h4>
+                    [cite_start]<p>SQL [cite: 19]</p>
+                </div>
+                <div>
+                    <h4>Languages</h4>
+                    [cite_start]<p>Python [cite: 18]</p>
+                </div>
+                <div>
+                    <h4>Other Tools</h4>
+                    [cite_start]<p>Tally ERP.9 [cite: 20]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="container">
+        <h2>Experience & Education</h2>
+        
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    [cite_start]<h4>PGDM, Business Analytics [cite: 13]</h4>
+                    [cite_start]<p>Siva Sivani Institute of Management, Hyderabad [cite: 10, 14]</p>
+                    [cite_start]<span class="date">July 2023 - Apr 2025 [cite: 11, 12]</span>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    [cite_start]<h4>Bachelor of Business Administration [cite: 16]</h4>
+                    [cite_start]<p>Westin Business School, Vijayawada [cite: 15, 21]</p>
+                    [cite_start]<span class="date">June 2021 - July 2023 [cite: 21]</span>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    [cite_start]<h4>Finance Analytics Intern [cite: 29]</h4>
+                    [cite_start]<p>Internship Studio [cite: 28]</p>
+                    [cite_start]<span class="date">Dec 2024 - Jan 2025 [cite: 45]</span>
+                    <ul>
+                        [cite_start]<li>Prepared financial reports, budgets, and expense tracking. [cite: 30]</li>
+                        [cite_start]<li>Automated Excel tasks for financial modeling and reporting. [cite: 31]</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    [cite_start]<h4>Data Analytics Intern [cite: 24]</h4>
+                    [cite_start]<p>Internship Studio [cite: 23]</p>
+                    [cite_start]<span class="date">Jul 2024 - Sep 2024 [cite: 43]</span>
+                    <ul>
+                        [cite_start]<li>Worked on real-time data projects using Excel and SQL. [cite: 26]</li>
+                        [cite_start]<li>Analyzed datasets to identify patterns and business opportunities. [cite: 26]</li>
+                        [cite_start]<li>Built reports and dashboards to communicate findings. [cite: 27]</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>I'm currently seeking new opportunities. Feel free to reach out.</p>
+            <div class="contact-links">
+                [cite_start]<a href="mailto:adityavardhan631@gmail.com" class="contact-button">Email: adityavardhan631@gmail.com [cite: 2]</a>
+                [cite_start]<a href="https://linkedin.com/in/adityabuddha" target="_blank" class="contact-button">LinkedIn: linkedin.com/in/adityabuddha [cite: 4]</a>
+                [cite_start]<a href="tel:+91-7286828547" class="contact-button">Phone: +91-7286828547 [cite: 2]</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Aditya Vardhan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+/* === Global Styles === */
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+h1, h2, h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    border-bottom: 3px solid #007bff;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+section {
+    padding: 60px 0;
+}
+
+/* === Header & Navigation === */
+header {
+    background-color: #2c3e50;
+    color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #007bff;
+}
+
+.header-content {
+    padding: 80px 0;
+}
+
+.header-content h1 {
+    font-size: 3rem;
+    color: #ffffff;
+    margin: 0;
+}
+
+.header-content .subtitle {
+    font-size: 1.25rem;
+    color: #ecf0f1;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.cta-button {
+    background-color: #007bff;
+    color: #ffffff;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #0056b3;
+}
+
+/* === Projects Section === */
+#projects {
+    text-align: center;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    text-align: left;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: #007bff;
+}
+
+.project-card p {
+    margin-bottom: 15px;
+}
+
+.project-link {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+/* === Skills Section === */
+.skills-section {
+    background-color: #ecf0f1;
+    text-align: center;
+    padding: 60px 0;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.skills-grid div {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.skills-grid h4 {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+/* === Experience & Education (Timeline) === */
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: #007bff;
+    border-radius: 2px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 30px;
+    padding-left: 40px;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 4px solid #007bff;
+}
+
+.timeline-content h4 {
+    font-size: 1.3rem;
+    margin: 0 0 5px 0;
+}
+
+.timeline-content p {
+    margin: 0 0 10px 0;
+    font-style: italic;
+    color: #555;
+}
+
+.timeline-content .date {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #007bff;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+.timeline-content ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+/* === Footer / Contact === */
+footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    text-align: center;
+    padding: 60px 0 20px 0;
+}
+
+footer h2 {
+    color: #ffffff;
+    border-bottom-color: #007bff;
+}
+
+footer p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.contact-button {
+    background: #f9f9f9;
+    color: #2c3e50;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #007bff;
+    color: #ffffff;
+}
+
+.footer-bottom {
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #bdc3c7;
+}
+
+/* === Responsive Design === */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .header-content h1 {
+        font-size: 2.5rem;
+    }
+}
